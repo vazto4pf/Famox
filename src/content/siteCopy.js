@@ -1,0 +1,615 @@
+const siteCopy = {
+  en: {
+    language: 'en',
+    whatsappNumber: '15551234567',
+    hero: {
+      kicker: 'Fast local delivery',
+      title: 'Fresh essentials delivered in minutes',
+      description:
+        'Famox brings groceries, snacks, drinks, and daily essentials to your door with clear updates and reliable timing.',
+      primaryCta: 'Order on WhatsApp',
+      secondaryCta: 'See how it works',
+    },
+    trustBar: {
+      kicker: 'PROVEN BY EVERYDAY DELIVERY',
+      title: 'Trusted by the businesses and customers who move Lome daily.',
+      description: 'From food vendors to online sellers and office teams, FAMOX supports the day-to-day deliveries that require speed, consistency, and clear communication.',
+      groups: [
+        { name: 'Restaurants' },
+        { name: 'Online Shops' },
+        { name: 'Corporate Offices' },
+        { name: 'Fashion Brands' },
+        { name: 'Pharmacies' },
+        { name: 'Personal Errands' },
+      ],
+    },
+    howItWorks: {
+      kicker: 'How it works',
+      title: 'A simple order flow from request to doorstep',
+      description: 'Send your needs, confirm the details, and let our team handle the delivery.',
+      stepBadge: 'Step',
+      ariaLabel: 'View step details',
+      steps: [
+        {
+          title: 'Send your request',
+          description: 'Message us on WhatsApp with your items, address, and preferred time.',
+        },
+        {
+          title: 'We confirm availability',
+          description: 'Our team checks stock and delivery timing before we proceed.',
+        },
+        {
+          title: 'Track the delivery',
+          description: 'We keep you updated until your order arrives safely.',
+        },
+      ],
+    },
+    services: {
+      kicker: 'Our services',
+      title: 'Built to deliver. Designed to feel structured and dependable.',
+      description:
+        'Inspired by stronger courier brands, this section gives FAMOX a cleaner service presentation: easy to scan, easy to trust, and easy to request.',
+      helperText:
+        'Swipe or scroll through the service cards to explore the different delivery options FAMOX offers.',
+      ctaText: 'Request this service',
+      badgeLabel: 'Fast response',
+      services: [
+        {
+          id: 'express-delivery',
+          title: 'Express Delivery',
+          description:
+            'Urgent same-day dispatch for time-sensitive packages, food orders, and business requests.',
+          badge: 'Fast response',
+          helperText: 'Same-day priority',
+          ctaText: 'Request this service',
+        },
+        {
+          id: 'standard-delivery',
+          title: 'Standard Delivery',
+          description:
+            'Reliable scheduled delivery for everyday drop-offs and routine requests.',
+          badge: 'Reliable window',
+          helperText: 'Planned dispatch',
+          ctaText: 'Request this service',
+        },
+        {
+          id: 'personal-errands',
+          title: 'Personal Errands',
+          description:
+            'Pickups, drop-offs, and quick local errands handled with care and clarity.',
+          badge: 'Flexible support',
+          helperText: 'Local help',
+          ctaText: 'Request this service',
+        },
+        {
+          id: 'business-dispatch',
+          title: 'Business Dispatch',
+          description:
+            'Regular business deliveries, document runs, and recurring dispatch support.',
+          badge: 'Team pickup',
+          helperText: 'For offices and shops',
+          ctaText: 'Request this service',
+        },
+      ],
+    },
+    whyChoose: {
+      kicker: 'Why choose Famox',
+      title: 'Made for convenience, speed, and clear communication',
+      description: 'We focus on the delivery details that matter most to busy customers.',
+      takeawayLabel: 'Famox advantage',
+      takeawayText: 'Fast replies, simple ordering, and dependable updates from start to finish.',
+      benefits: [
+        {
+          title: 'Quick responses',
+          description: 'We reply fast so you can place and confirm orders without delays.',
+        },
+        {
+          title: 'Live coordination',
+          description: 'Our team follows up on availability and delivery timing in real time.',
+        },
+        {
+          title: 'Flexible requests',
+          description: 'Send custom orders for home, office, or event needs.',
+        },
+        {
+          title: 'Friendly support',
+          description: 'Need help? We keep the process clear and easy to follow.',
+        },
+      ],
+    },
+    serviceAreas: {
+      kicker: 'Service areas',
+      title: 'Delivering across nearby neighborhoods',
+      description: 'We cover a growing list of local zones with fast response times.',
+      zones: [
+        {
+          title: 'City center',
+          description: 'Ideal for offices, apartments, and urgent same-day needs.',
+          neighborhoods: ['Downtown', 'Business district', 'Central market'],
+        },
+        {
+          title: 'Residential areas',
+          description: 'Reliable delivery for homes, gated communities, and families.',
+          neighborhoods: ['North estates', 'South view', 'Lake side'],
+        },
+        {
+          title: 'Commercial areas',
+          description: 'Support for shops, cafés, and busy workspaces.',
+          neighborhoods: ['Industrial park', 'Main avenue', 'Harbor road'],
+        },
+      ],
+    },
+    pricing: {
+      kicker: 'Pricing',
+      title: 'Transparent delivery options',
+      description: 'Choose the option that fits your delivery size and timing.',
+      deliveryTimeLabel: 'Delivery time',
+      areasLabel: 'Areas',
+      chooseThisOption: 'Choose this option',
+      footerNote: 'Final pricing depends on distance, item count, and timing.',
+      tiers: [
+        {
+          name: 'Basic',
+          price: 'From 1,000 FCFA',
+          deliveryTime: '30–45 min',
+          areas: 'Nearby zones',
+          description: 'Best for quick small orders.',
+          features: ['Fast confirmation', 'Standard support'],
+        },
+        {
+          name: 'Priority',
+          price: 'From 1,500 FCFA',
+          deliveryTime: '20–30 min',
+          areas: 'Most zones',
+          description: 'For orders that need quicker turnaround.',
+          features: ['Priority dispatch', 'Live updates'],
+        },
+        {
+          name: 'Business',
+          price: 'Custom quote',
+          deliveryTime: 'Scheduled',
+          areas: 'Extended zones',
+          description: 'Ideal for recurring office or business deliveries.',
+          features: ['Custom quotes', 'Dedicated coordination'],
+        },
+      ],
+    },
+    testimonials: {
+      kicker: 'What customers say',
+      title: 'Trusted by people who need dependable delivery',
+      description: 'A quick look at what customers appreciate most about Famox.',
+      ratingLabel: 'Rating',
+      testimonials: [
+        {
+          name: 'Amina',
+          role: 'Home customer',
+          quote: 'The order arrived fast and the updates were clear the whole way.',
+          rating: 5,
+        },
+        {
+          name: 'Daniel',
+          role: 'Office manager',
+          quote: 'Perfect for office restocks. The team is responsive and organized.',
+          rating: 5,
+        },
+        {
+          name: 'Karla',
+          role: 'Shop owner',
+          quote: 'Easy to message, easy to confirm, and delivery is always on time.',
+          rating: 5,
+        },
+      ],
+    },
+    footer: {
+      description: 'Fast and reliable delivery service in Lome, Togo. Built to make ordering easy, coverage clear, and customer trust immediate.',
+      quickLinksHeading: 'Quick Links',
+      quickLinks: [
+        { label: 'Home', href: '#home' },
+        { label: 'Services', href: '#services' },
+        { label: 'How It Works', href: '#how-it-works' },
+        { label: 'Pricing', href: '#pricing' },
+      ],
+      businessHoursHeading: 'Business Hours',
+      businessHours: [
+        { label: 'Mon-Sat: 7:00 AM - 9:00 PM' },
+        { label: 'Sunday: 9:00 AM - 7:00 PM' },
+      ],
+      emergencyText: '24/7 Emergency Delivery',
+      followUsHeading: 'Follow Us',
+      policyHeading: 'Policies',
+      policies: [
+        { label: 'Privacy Policy', href: '#privacy' },
+        { label: 'Terms of Service', href: '#terms' },
+      ],
+      rightsText: '© {year} FAMOX. All rights reserved.',
+      deliveryNote: 'Delivering across Lome with speed, care, and clear communication.',
+      socialLinks: [
+        { label: 'Instagram', href: 'https://instagram.com/famoxdelivery', icon: 'instagram' },
+        { label: 'TikTok', href: 'https://tiktok.com/@famoxdelivery', icon: 'tiktok' },
+        { label: 'Facebook', href: 'https://facebook.com/famoxdelivery', icon: 'facebook' },
+        { label: 'WhatsApp', href: 'https://wa.me/22892000000', icon: 'whatsapp' },
+      ],
+    },
+    quickOrderForm: {
+      kicker: 'Quick order',
+      modalTitle: 'Place your order',
+      closeAriaLabel: 'Close order form',
+      checkboxLabel: 'I agree to be contacted on WhatsApp.',
+      submitButtonText: 'Send order via WhatsApp',
+      noteText: 'We will review your request and get back to you as soon as possible.',
+      whatsappTitle: 'New order request',
+      whatsappFields: {
+        name: 'Name',
+        phone: 'Phone',
+        address: 'Address',
+        service: 'Service',
+        details: 'Details',
+      },
+      fields: [
+        { key: 'name', label: 'Name', placeholder: 'Your full name', type: 'text', required: true },
+        { key: 'phone', label: 'Phone', placeholder: 'Phone number', type: 'tel', required: true },
+        { key: 'address', label: 'Address', placeholder: 'Delivery address', type: 'text', required: true },
+        { key: 'service', label: 'Service', placeholder: 'What do you need?', type: 'text', required: true },
+        { key: 'details', label: 'Details', placeholder: 'Add any notes here', type: 'textarea', required: false },
+      ],
+      validation: {
+        required: 'This field is required.',
+        mandatory: 'This field is required.',
+        phone: 'Please enter a valid phone number.',
+        phoneInvalid: 'Please enter a valid phone number.',
+        checkbox: 'Please confirm to continue.',
+        terms: 'Please confirm to continue.',
+        generic: 'Please complete the highlighted fields.',
+        default: 'Please complete the highlighted fields.',
+        labels: {
+          name: 'Name',
+          phone: 'Phone',
+          address: 'Address',
+          service: 'Service',
+          details: 'Details',
+        },
+      },
+      checkboxCheckedText: 'Yes',
+      checkboxFallback: 'I agree to be contacted on WhatsApp.',
+      whatsappNumber: '15551234567',
+    },
+    floatingWhatsApp: {
+      ariaLabel: 'Chat with Famox on WhatsApp',
+      title: 'Send us a WhatsApp message',
+      message: 'Hello, I would like to know more about your delivery services.',
+      whatsappNumber: '15551234567',
+    },
+    contact: {
+      kicker: 'Contact',
+      title: 'Talk to our team',
+      description: 'Reach out for a quote, order update, or a quick question.',
+      badgeLabel: 'Fast reply',
+      badgeText: 'We usually reply within a few minutes.',
+      businessHoursHeading: 'Business hours',
+      businessHours: [
+        { day: 'Monday – Friday', time: '8:00 AM – 8:00 PM' },
+        { day: 'Saturday', time: '9:00 AM – 6:00 PM' },
+        { day: 'Sunday', time: '10:00 AM – 4:00 PM' },
+      ],
+      businessHoursText: 'Open daily with fast response times.',
+      contactMethodsHeading: 'Contact methods',
+      ctaKicker: 'Need help now?',
+      ctaText: 'Send us a message and we will answer as soon as possible.',
+      ctaButtonText: 'Contact us',
+      ctaHref: 'https://wa.me/15551234567',
+      methods: [
+        { type: 'phone', label: 'Phone', value: '+1 (555) 123-4567', href: 'tel:+15551234567' },
+        { type: 'email', label: 'Email', value: 'hello@famox.com', href: 'mailto:hello@famox.com' },
+        { type: 'whatsapp', label: 'WhatsApp', value: '+1 (555) 123-4567', href: 'https://wa.me/15551234567' },
+      ],
+    },
+  },
+  fr: {
+    language: 'fr',
+    whatsappNumber: '15551234567',
+    hero: {
+      kicker: 'Livraison locale rapide',
+      title: 'Des essentiels livrés en quelques minutes',
+      description:
+        'Famox apporte des courses, encas, boissons et produits du quotidien directement chez vous avec un suivi clair et fiable.',
+      primaryCta: 'Commander sur WhatsApp',
+      secondaryCta: 'Voir le fonctionnement',
+    },
+    trustBar: {
+      kicker: 'ÉPROUVÉ PAR LES LIVRAISONS QUOTIDIENNES',
+      title: 'Faites confiance aux entreprises et clients qui font bouger Lomé au quotidien.',
+      description: 'Des vendeurs de nourriture aux boutiques en ligne et équipes de bureau, FAMOX soutient les livraisons quotidiennes qui exigent rapidité, constance et communication claire.',
+      groups: [
+        { name: 'Restaurants' },
+        { name: 'Boutiques en Ligne' },
+        { name: 'Bureaux d\'Entreprise' },
+        { name: 'Marques de Mode' },
+        { name: 'Pharmacies' },
+        { name: 'Courses Personnelles' },
+      ],
+    },
+    howItWorks: {
+      kicker: 'Comment ça marche',
+      title: 'Un processus simple de la demande à la porte',
+      description: 'Envoyez vos besoins, validez les détails et laissez notre équipe s’occuper de la livraison.',
+      stepBadge: 'Étape',
+      ariaLabel: 'Voir les détails de l’étape',
+      steps: [
+        {
+          title: 'Envoyez votre demande',
+          description: 'Écrivez-nous sur WhatsApp avec vos articles, votre adresse et l’heure souhaitée.',
+        },
+        {
+          title: 'Nous confirmons la disponibilité',
+          description: 'Notre équipe vérifie le stock et le délai avant de continuer.',
+        },
+        {
+          title: 'Suivez la livraison',
+          description: 'Nous vous tenons informé jusqu’à l’arrivée de votre commande.',
+        },
+      ],
+    },
+    services: {
+      kicker: 'Nos services',
+      title: 'Pensés pour livrer. Conçus pour être structurés et fiables.',
+      description:
+        'Inspirée des meilleures marques de messagerie, cette section offre à FAMOX une présentation plus nette : facile à lire, facile à faire confiance et facile à commander.',
+      helperText:
+        'Faites défiler les cartes de service pour découvrir les différentes options de livraison proposées par FAMOX.',
+      ctaText: 'Demander ce service',
+      badgeLabel: 'Réponse rapide',
+      services: [
+        {
+          id: 'express-delivery',
+          title: 'Livraison express',
+          description:
+            'Livraison urgente le jour même pour les colis sensibles au temps, les commandes alimentaires et les besoins professionnels.',
+          badge: 'Réponse rapide',
+          helperText: 'Priorité le jour même',
+          ctaText: 'Demander ce service',
+        },
+        {
+          id: 'standard-delivery',
+          title: 'Livraison standard',
+          description:
+            'Livraison programmée fiable pour les dépôts quotidiens et les demandes récurrentes.',
+          badge: 'Créneau fiable',
+          helperText: 'Dispatch planifié',
+          ctaText: 'Demander ce service',
+        },
+        {
+          id: 'personal-errands',
+          title: 'Courses personnelles',
+          description:
+            'Courses, dépôts et petites tâches locales pris en charge avec soin et clarté.',
+          badge: 'Soutien flexible',
+          helperText: 'Aide locale',
+          ctaText: 'Demander ce service',
+        },
+        {
+          id: 'business-dispatch',
+          title: 'Dépêches professionnelles',
+          description:
+            'Livraisons régulières pour les entreprises, les documents et les tournées de dispatch.',
+          badge: 'Équipe dédiée',
+          helperText: 'Bureaux et commerces',
+          ctaText: 'Demander ce service',
+        },
+      ],
+    },
+    whyChoose: {
+      kicker: 'Pourquoi choisir Famox',
+      title: 'Pensé pour la simplicité, la rapidité et la clarté',
+      description: 'Nous nous concentrons sur les détails de livraison qui comptent le plus.',
+      takeawayLabel: 'Atout Famox',
+      takeawayText: 'Réponses rapides, commande simple et suivi fiable du début à la fin.',
+      benefits: [
+        {
+          title: 'Réponses rapides',
+          description: 'Nous répondons vite pour confirmer votre commande sans délai.',
+        },
+        {
+          title: 'Coordination en direct',
+          description: 'Notre équipe suit la disponibilité et le délai en temps réel.',
+        },
+        {
+          title: 'Demandes flexibles',
+          description: 'Envoyez des commandes personnalisées pour la maison, le bureau ou un événement.',
+        },
+        {
+          title: 'Support sympathique',
+          description: 'Besoin d’aide ? Nous rendons le processus simple et clair.',
+        },
+      ],
+    },
+    serviceAreas: {
+      kicker: 'Zones desservies',
+      title: 'Livraison dans les quartiers proches',
+      description: 'Nous couvrons une liste croissante de zones locales avec des délais rapides.',
+      zones: [
+        {
+          title: 'Centre-ville',
+          description: 'Idéal pour les bureaux, appartements et besoins urgents.',
+          neighborhoods: ['Centre', 'Quartier affaires', 'Marché central'],
+        },
+        {
+          title: 'Zones résidentielles',
+          description: 'Livraison fiable pour les maisons et les familles.',
+          neighborhoods: ['Résidences nord', 'Vue sud', 'Rive du lac'],
+        },
+        {
+          title: 'Zones commerciales',
+          description: 'Pour les boutiques, cafés et espaces de travail.',
+          neighborhoods: ['Parc industriel', 'Avenue principale', 'Route du port'],
+        },
+      ],
+    },
+    pricing: {
+      kicker: 'Tarifs',
+      title: 'Options de livraison transparentes',
+      description: 'Choisissez l’option adaptée à la taille et au délai de votre commande.',
+      deliveryTimeLabel: 'Délai de livraison',
+      areasLabel: 'Zones',
+      chooseThisOption: 'Choisir cette option',
+      footerNote: 'Le prix final dépend de la distance, du nombre d’articles et de l’horaire.',
+      tiers: [
+        {
+          name: 'Basique',
+          price: 'À partir de 1 000 FCFA',
+          deliveryTime: '30–45 min',
+          areas: 'Zones proches',
+          description: 'Idéal pour les petites commandes rapides.',
+          features: ['Confirmation rapide', 'Support standard'],
+        },
+        {
+          name: 'Prioritaire',
+          price: 'À partir de 1 500 FCFA',
+          deliveryTime: '20–30 min',
+          areas: 'La plupart des zones',
+          description: 'Pour les commandes nécessitant plus de rapidité.',
+          features: ['Dispatch prioritaire', 'Suivi en direct'],
+        },
+        {
+          name: 'Entreprise',
+          price: 'Sur devis',
+          deliveryTime: 'Planifié',
+          areas: 'Zones étendues',
+          description: 'Parfait pour les livraisons récurrentes de bureau.',
+          features: ['Devis personnalisés', 'Coordination dédiée'],
+        },
+      ],
+    },
+    testimonials: {
+      kicker: 'Avis clients',
+      title: 'Approuvé par ceux qui ont besoin d’une livraison fiable',
+      description: 'Un aperçu de ce que les clients apprécient le plus chez Famox.',
+      ratingLabel: 'Note',
+      testimonials: [
+        {
+          name: 'Amina',
+          role: 'Cliente à domicile',
+          quote: 'La commande est arrivée vite et les mises à jour étaient très claires.',
+          rating: 5,
+        },
+        {
+          name: 'Daniel',
+          role: 'Responsable de bureau',
+          quote: 'Parfait pour les réassorts du bureau. L’équipe est réactive et organisée.',
+          rating: 5,
+        },
+        {
+          name: 'Karla',
+          role: 'Propriétaire de boutique',
+          quote: 'Simple à contacter, simple à confirmer, et la livraison est toujours à l’heure.',
+          rating: 5,
+        },
+      ],
+    },
+    footer: {
+      description: 'Service de livraison premium pour vos essentiels du quotidien.',
+      quickLinksHeading: 'Liens rapides',
+      quickLinks: [
+        { label: 'Accueil', href: '#home' },
+        { label: 'Services', href: '#services' },
+        { label: 'Tarifs', href: '#pricing' },
+        { label: 'Contact', href: '#contact' },
+      ],
+      businessHoursHeading: 'Heures d’ouverture',
+      businessHours: 'Ouvert tous les jours avec des réponses rapides.',
+      followUsHeading: 'Suivez-nous',
+      policyHeading: 'Politiques',
+      policies: [
+        { label: 'Politique de confidentialité', href: '#privacy' },
+        { label: 'Conditions de service', href: '#terms' },
+      ],
+      rightsText: '© {year} Famox. Tous droits réservés.',
+      deliveryNote: 'Les délais de livraison peuvent varier selon la distance et la taille de la commande.',
+      socialLinks: [
+        { label: 'Instagram', href: 'https://instagram.com/famoxdelivery', icon: 'instagram' },
+        { label: 'TikTok', href: 'https://tiktok.com/@famoxdelivery', icon: 'tiktok' },
+        { label: 'Facebook', href: 'https://facebook.com/famoxdelivery', icon: 'facebook' },
+        { label: 'WhatsApp', href: 'https://wa.me/22892000000', icon: 'whatsapp' },
+      ],
+    },
+    quickOrderForm: {
+      kicker: 'Commande rapide',
+      modalTitle: 'Passez votre commande',
+      closeAriaLabel: 'Fermer le formulaire',
+      checkboxLabel: 'J’accepte d’être contacté sur WhatsApp.',
+      submitButtonText: 'Envoyer la commande via WhatsApp',
+      noteText: 'Nous examinerons votre demande et vous répondrons dès que possible.',
+      whatsappTitle: 'Nouvelle demande de commande',
+      whatsappFields: {
+        name: 'Nom',
+        phone: 'Téléphone',
+        address: 'Adresse',
+        service: 'Service',
+        details: 'Détails',
+      },
+      fields: [
+        { key: 'name', label: 'Nom', placeholder: 'Votre nom complet', type: 'text', required: true },
+        { key: 'phone', label: 'Téléphone', placeholder: 'Numéro de téléphone', type: 'tel', required: true },
+        { key: 'address', label: 'Adresse', placeholder: 'Adresse de livraison', type: 'text', required: true },
+        { key: 'service', label: 'Service', placeholder: 'De quoi avez-vous besoin ?', type: 'text', required: true },
+        { key: 'details', label: 'Détails', placeholder: 'Ajoutez des notes ici', type: 'textarea', required: false },
+      ],
+      validation: {
+        required: 'Ce champ est obligatoire.',
+        mandatory: 'Ce champ est obligatoire.',
+        phone: 'Veuillez saisir un numéro de téléphone valide.',
+        phoneInvalid: 'Veuillez saisir un numéro de téléphone valide.',
+        checkbox: 'Veuillez confirmer pour continuer.',
+        terms: 'Veuillez confirmer pour continuer.',
+        generic: 'Veuillez compléter les champs mis en évidence.',
+        default: 'Veuillez compléter les champs mis en évidence.',
+        labels: {
+          name: 'Nom',
+          phone: 'Téléphone',
+          address: 'Adresse',
+          service: 'Service',
+          details: 'Détails',
+        },
+      },
+      checkboxCheckedText: 'Oui',
+      checkboxFallback: 'J’accepte d’être contacté sur WhatsApp.',
+      whatsappNumber: '15551234567',
+    },
+    floatingWhatsApp: {
+      ariaLabel: 'Discuter avec Famox sur WhatsApp',
+      title: 'Envoyer un message WhatsApp',
+      message: 'Bonjour, je souhaite en savoir plus sur vos services de livraison.',
+      whatsappNumber: '15551234567',
+    },
+    contact: {
+      kicker: 'Contact',
+      title: 'Parlez à notre équipe',
+      description: 'Contactez-nous pour un devis, une mise à jour de commande ou une question rapide.',
+      badgeLabel: 'Réponse rapide',
+      badgeText: 'Nous répondons généralement en quelques minutes.',
+      businessHoursHeading: 'Heures d’ouverture',
+      businessHours: [
+        { day: 'Lundi – Vendredi', time: '8h00 – 20h00' },
+        { day: 'Samedi', time: '9h00 – 18h00' },
+        { day: 'Dimanche', time: '10h00 – 16h00' },
+      ],
+      businessHoursText: 'Ouvert tous les jours avec des réponses rapides.',
+      contactMethodsHeading: 'Moyens de contact',
+      ctaKicker: 'Besoin d’aide maintenant ?',
+      ctaText: 'Envoyez-nous un message et nous vous répondrons dès que possible.',
+      ctaButtonText: 'Nous contacter',
+      ctaHref: 'https://wa.me/15551234567',
+      methods: [
+        { type: 'phone', label: 'Téléphone', value: '+1 (555) 123-4567', href: 'tel:+15551234567' },
+        { type: 'email', label: 'E-mail', value: 'hello@famox.com', href: 'mailto:hello@famox.com' },
+        { type: 'whatsapp', label: 'WhatsApp', value: '+1 (555) 123-4567', href: 'https://wa.me/15551234567' },
+      ],
+    },
+  },
+}
+
+export const getSiteCopy = (language) => {
+  const normalized = language === 'fr' ? 'fr' : 'en'
+  return siteCopy[normalized] ?? siteCopy.en
+}
+
+export default siteCopy

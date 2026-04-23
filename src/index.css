@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    color: #001F3F;
+    background-color: #ffffff;
+    --famox-navy: #001F3F;
+    --famox-navy-soft: #11345A;
+    --famox-orange: #FF6B35;
+    --famox-orange-deep: #E4572A;
+    --famox-white: #FFFFFF;
+    --famox-mist: #F3F4F6;
+    --famox-slate: #6B7280;
+    font-family: 'Manrope', 'Segoe UI', sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    background-color: #f3f4f6;
+    color: #001F3F;
+}
+
+#app {
+    min-height: 100vh;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #FF6B35;
+    outline-offset: 2px;
+}
+
+::selection {
+    background: #FF6B35;
+    color: #ffffff;
+}
+
+button,
+a {
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f3f4f6;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #FF6B35;
+    border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #E4572A;
+}
+
+@layer components {
+    .section-shell {
+        @apply px-4 py-16 md:py-20;
+    }
+
+    .section-frame {
+        @apply mx-auto max-w-7xl;
+    }
+
+    .section-kicker {
+        @apply mb-3 text-sm font-semibold uppercase tracking-[0.28em] text-famox-orange;
+    }
+
+    .section-title {
+        @apply text-3xl font-black tracking-tight text-famox-navy md:text-5xl;
+    }
+
+    .section-copy {
+        @apply text-base leading-7 text-famox-slate md:text-lg;
+    }
+
+    .surface-card {
+        @apply rounded-[1.5rem] border border-famox-navy/10 bg-white;
+        box-shadow: 0 10px 30px rgba(0, 31, 63, 0.08);
+    }
+}
